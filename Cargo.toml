@@ -8,3 +8,6 @@ repository = "https://github.com/SwohamHQ/swoham_io"
 readme = "README.md"
 keywords = ["cli", "input", "io", "parsing", "stdin"]
 categories = ["command-line-interface", "parsing"]
+exclude = [
+    "target/**",
+]
